@@ -40,8 +40,20 @@ Changes to be committed:
 
 * from github, 'merge'
 
+# Create our [pypi](https://pypi.org/manage/projects/) package
+Documentation [Packaging](https://packaging.python.org/tutorials/packaging-projects/).
 
+Check pip version and python.
+```
+python -V
+python -m pip --version
+```
 
+Make sure you have the latest versions of setuptools and wheel installed.
+**Remark**: in PyCharm, you can install from 'settings, interpreter', to be sure that installation is done in your venv.
+```
+python -m pip install --user --upgrade setuptools wheel
+```
 
 
 
