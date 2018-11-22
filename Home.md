@@ -44,4 +44,11 @@ Changes to be committed:
 Documentation [Packaging](https://packaging.python.org/tutorials/packaging-projects/).
 [Pypirc](https://dzone.com/articles/executable-package-pip-install) 
 
+Upload tricks:
+* create file ~/.pypirc
+* run these commands
+```
+python setup.py sdist bdist_wheel
+python -m twine upload dist/* --skip-existing
+```
 
