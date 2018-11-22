@@ -52,3 +52,8 @@ python setup.py sdist bdist_wheel
 python -m twine upload dist/* --skip-existing
 ```
 
+# How to check new versions of same module in python console
+```
+import imp
+imp.reload(hw_nfr_cs410_pip_test)
+```
