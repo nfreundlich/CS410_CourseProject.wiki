@@ -43,6 +43,7 @@ Changes to be committed:
 # Create our [pypi](https://pypi.org/manage/projects/) package
 Documentation [Packaging](https://packaging.python.org/tutorials/packaging-projects/).
 [Pypirc](https://dzone.com/articles/executable-package-pip-install) 
+[setup.py] (https://packaging.python.org/guides/distributing-packages-using-setuptools/#setup-cfg)
 
 Upload tricks:
 * create file ~/.pypirc
