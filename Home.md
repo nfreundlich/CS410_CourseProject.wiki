@@ -1,4 +1,4 @@
-Welcome to the Dummy_CS410 wiki!
+Welcome to our CS410 course project wiki!
 
 # Project setup
 
