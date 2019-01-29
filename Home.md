@@ -58,3 +58,13 @@ python -m twine upload dist/* --skip-existing
 import imp
 imp.reload(hw_nfr_cs410_pip_test)
 ```
+
+# If you want to deploy a new version (in this project)
+* edit setup.py, and change at least the version:
+```
+setuptools.setup(
+    name="feature_mining",
+    version="0.1.1",
+    ... ... )
+```
+* launch ./update_pip.sh
